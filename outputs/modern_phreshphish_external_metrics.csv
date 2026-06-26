@@ -1,0 +1,2 @@
+dataset,train_rows,test_rows,accuracy,precision,recall,f1,f2,mcc,roc_auc,pr_auc
+PhreshPhish small balanced external test,1000,400,0.8575,0.848780487804878,0.87,0.8592592592592593,0.8656716417910447,0.7152235422909081,0.9201499999999999,0.9263380623949852

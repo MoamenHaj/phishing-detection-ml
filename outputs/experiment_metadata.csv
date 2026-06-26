@@ -1,0 +1,15 @@
+,0
+raw_rows,11055
+duplicates_removed,5206
+clean_rows,5849
+duplicate_rate,0.4709181365897784
+train_rows_after_split,4679
+test_rows_after_split,1170
+best_standalone_model,XGBoost
+best_threshold_by_f2,0.23
+best_k,35
+rfecv_features,20
+pca_components,15
+smote_train_rows,4830
+phishguard_family_models,"Random Forest, Gradient Boosting, CatBoost, XGBoost"
+compact_legacy_models,"Compact PG-Logistic Regression, Compact PG-KNN, Compact PG-GaussianNB"
