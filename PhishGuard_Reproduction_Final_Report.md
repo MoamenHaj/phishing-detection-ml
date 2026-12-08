@@ -1,6 +1,6 @@
 ---
 title: "Critical Evaluation and Reproduction of PhishGuard for Phishing Website Detection"
-author: "Moamen Haj Yousef - Student ID: 212489942"
+author: "Moamen Haj Yousef
 date: "June 26, 2026"
 geometry: margin=1in
 fontsize: 10pt
