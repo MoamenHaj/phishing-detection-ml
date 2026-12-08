@@ -1,7 +1,6 @@
 # Phishing Website Detection - PhishGuard Reproduction and Critical Evaluation
 
 **Student:** Moamen Haj Yousef  
-**Student ID:** **212489942**
 
 This repository contains a reproducibility and critical-evaluation project for the Data Science in Cyber final assignment.
 
